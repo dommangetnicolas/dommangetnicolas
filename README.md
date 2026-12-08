@@ -13,8 +13,8 @@ A Mac app that duplicates a Microsoft Edge profile, bookmarks, extensions and se
 **[clean-assets-meta](https://github.com/dommangetnicolas/clean-assets-meta)** · CLI · TypeScript · Open source
 A command-line tool that strips location, camera and date metadata from photos and videos while keeping orientation and color profile, so files look the same after cleaning. [npm](https://www.npmjs.com/package/clean-assets-meta)
 
-**[Unfold: Private Journal](https://play.google.com/store/apps/details?id=com.unfold)** · iOS · Android
-A calm, private journal that notices what keeps coming back in your thoughts: moods, recurring patterns and clear summaries, with no ads and no sign-up. [App Store](https://apps.apple.com/app/unfold-private-diary-notes/id6819692657) · [Google Play](https://play.google.com/store/apps/details?id=com.unfold)
+**[Unfold: Anxiety & Mood Journal](https://play.google.com/store/apps/details?id=com.unfold)** · iOS · Android
+A private journal to empty your head at night and see what feeds your anxiety: say what's spinning, written or out loud, and Unfold shows you what keeps coming back. No ads, no sign-up. [App Store](https://apps.apple.com/app/unfold-private-diary-notes/id6819692657) · [Google Play](https://play.google.com/store/apps/details?id=com.unfold)
 
 ## Experience
 
