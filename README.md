@@ -7,6 +7,9 @@ Full-stack & mobile developer with 8+ years of experience building products used
 **[Magic Commit](https://github.com/dommangetnicolas/magic-commit)** · macOS · Swift · Open source
 A menu bar app that keeps an eye on your git projects and commits them with AI-written messages in one click, turning quick WIP commits into real ones before you push. [Website](https://magic-commit.nicolas-dmg.fr/)
 
+**[ProfileSmith](https://github.com/dommangetnicolas/profile-smith)** · macOS · Swift · Open source
+A Mac app that duplicates a Microsoft Edge profile, bookmarks, extensions and settings included, with a preview and dry run first, backups, and rollback if a clone fails. [Website](https://profile-smith.nicolas-dmg.fr/)
+
 **[clean-assets-meta](https://github.com/dommangetnicolas/clean-assets-meta)** · CLI · TypeScript · Open source
 A command-line tool that strips location, camera and date metadata from photos and videos while keeping orientation and color profile, so files look the same after cleaning. [npm](https://www.npmjs.com/package/clean-assets-meta)
 
